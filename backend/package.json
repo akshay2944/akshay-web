@@ -1,0 +1,20 @@
+{
+  "name": "mall_app",
+  "version": "1.0.0",
+  "description": "This is my first app project",
+  "license": "ISC",
+  "author": "Akshay Kumar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "echo \"No tests configured yet\""
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.12.3"
+  }
+}
