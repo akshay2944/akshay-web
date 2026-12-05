@@ -7,15 +7,6 @@ const dbconnection = async () => {
             process.env.MONGO_URI
         );
 
-        console.log("DB connected successfully");
-        if(dbconnection){
-            console.log("database")
-        }
-
-        app.listen(8001, () => {
-            console.log("App running on port 8001");
-        });
-
     } catch (error) {
         console.log("DB not connected");
         console.error(error);

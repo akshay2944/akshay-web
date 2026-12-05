@@ -1,12 +1,8 @@
-import api from "./instanc.jsx";
+import axios from "axios";
 
-const Registerapi= async (userdata) => {
-    await api.post("/api/user",userdata)
-    
-}
+const API = axios.create({
+  baseURL: "/",
+  withCredentials: true,
+});
 
-
-
-
-
-export {Registerapi}
+export default API;

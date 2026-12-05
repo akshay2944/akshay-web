@@ -4,6 +4,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import axios from "axios";
+import API from "../../api/api.jsx";
 
 
 // Validation schema
@@ -42,7 +43,7 @@ function LoginForm() {
   try {
     console.log("Sending data:", data);
 
-    const response = await axios.post(
+    const response = await API.post(
       "/api/test",
       data
     );

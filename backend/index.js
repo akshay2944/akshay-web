@@ -4,8 +4,7 @@ import { configDotenv } from "dotenv"
 
 configDotenv()
 
-if(dbconnection){
-    app.listen(8001, () => {
-        console.log("App running on port 8001");
-    });
-}
+dbconnection()
+ app.listen(8001, () => {
+            console.log("App running on port 8001");
+        });
