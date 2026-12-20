@@ -1,8 +1,8 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "/",
-  withCredentials: true,
+  baseURL: "http://localhost:8001",
+  withCredentials:true,
 });
 
 export default API;

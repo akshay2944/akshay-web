@@ -1,16 +1,17 @@
 import express from 'express'
+import cookieParser from "cookie-parser";
 import cors from "cors"
-import Router from './routeapis/rout.api.js'
-import LoginUser from './controller/accesscontroller/user.controller.js'
+import { Router } from './controller/routercontroller/router.controller.js';
 const app = express()
 app.use(express.json());
+app.use(cookieParser());
 
 app.use(cors({
-  origin: "*",
-  credentials: false,
+  origin: "http://localhost:5173",
+  credentials:true,
 }));
 
-app.post("/api/test", LoginUser);
+app.use("/api", Router);
 
 
 
